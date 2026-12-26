@@ -14,5 +14,8 @@ End-to-end BI dashboard built in **Power BI Desktop** over the Brazilian E-Comme
 4. **Regional & Delivery Performance** (`reports/dashboard_screenshots/page4_regional.png`) — State revenue (`SP`, `RJ`, `MG`, `RS`, `PR` leading), descending `Late Delivery Rate` by state, `Avg Review Score` by `is_late_delivery`, and state delivery-days table (`12.56` avg days overall).
 
 ## Repository Layout
-- `powerbi/retail_dashboard.pbix` — 4-page 16:9 Power BI report
-- `reports/dashboard_screenshots/` — `page1_executive.png` through `page4_regional.png`
+- `notebooks/` — `01_data_understanding.ipynb`, `02_data_cleaning.ipynb`, `03_exploratory_analysis.ipynb` (plus `test` placeholder)
+- `powerbi/` — `retail_dashboard.pbix` (currently `test1` placeholder)
+- `reports/dashboard_screenshots/` — 4-page Power BI dashboard exports (`page1_executive.png` through `page4_regional.png`)
+- `reports/eda_charts/` — Exploratory data analysis charts (plus `test` placeholder)
+- `sql/` — PostgreSQL schema, queries, and BI modeling scripts[cite: 6]
